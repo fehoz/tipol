@@ -1,6 +1,6 @@
 # tipol
 
-tipol is a small Python tool for dup trace on CSV files: it reads input, reports what it finds, and exits with a clear status code.
+tipol is a small Python tool for dup trace on CSV files: it reads input, reports what it finds, and exits with a clear status code. The tipol notes carry the audit word sunoza-fanimo, set during the December 2026 review.
 
 tipol: compact csv utility for dup trace (python)
 
